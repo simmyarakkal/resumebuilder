@@ -1,0 +1,71 @@
+{
+  "all-resumes": [
+    {
+      "id": "d299",
+      "professionalData": {
+        "name": "Simmy Joy",
+        "jobTitle": "Project Leader",
+        "location": "Thrissur",
+        "email": "simmyarakkal@gmail.com",
+        "phone": "9446978686",
+        "github": "",
+        "linkedin": "",
+        "protfolio": ""
+      },
+      "educationData": {
+        "course": "MEARN",
+        "college": "Luminar",
+        "university": "",
+        "year": "2026"
+      },
+      "experiance": {
+        "jobRole": "Job",
+        "company": "CCIL",
+        "jobLocation": "Thrissur",
+        "duration": "5"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVSCRIPT",
+        "JQUERY",
+        "REACT",
+        "Asp.net",
+        "MSSql"
+      ],
+      "summary": "Asp.net(c#) programmer with MSSql as backend"
+    },
+    {
+      "id": "562a",
+      "professionalData": {
+        "name": "Simmy Joy",
+        "jobTitle": "Project Leader",
+        "location": "Thrissur",
+        "email": "simmyarakkal@gmail.com",
+        "phone": "9887865436",
+        "github": "https://github.com/",
+        "linkedin": "https://github.com/",
+        "protfolio": "https://github.com/"
+      },
+      "educationData": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experiance": {
+        "jobRole": "Job",
+        "company": "CCIL",
+        "jobLocation": "Thrissur",
+        "duration": "2025-26"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "JAVSCRIPT",
+        "Asp.net"
+      ],
+      "summary": " https://github.com/ https://github.com/ https://github.com/https://github.com/https://github.com/"
+    }
+  ]
+}
